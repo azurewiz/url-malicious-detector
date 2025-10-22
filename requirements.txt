@@ -1,0 +1,29 @@
+# Core ML
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+# API
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# Feature extraction
+tldextract
+whois
+python-whois
+
+# Utilities
+python-dotenv
+requests
+
+# Data analysis
+jupyter
+matplotlib
+seaborn
+
+# Testing
+pytest
+httpx
